@@ -1,0 +1,535 @@
+{
+  "article_id": "TRD-01323",
+  "article_key": "numeral-systems-encoding-standard-cross-case-11",
+  "content_type": "data_trend_report",
+  "domain": "CV",
+  "sub_category": "CV-05",
+  "report_url": "https://www.supercalculator.top/insights/numeral-systems-encoding-standard-cross-case-11",
+  "calculators": [
+    {
+      "id": "CV-1525",
+      "slug": "cv-05-011--cv-1525",
+      "url": "https://www.supercalculator.top/calc/cv-05-011--cv-1525",
+      "standard_ref": "AUTH-CV-SI",
+      "title_en": "Binary to Decimal Converter — Positional Weight Expansion",
+      "title_zh": "二进制→十进制 · 按权展开在线计算器",
+      "source_file": "src/cv-05-011--cv-1525.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "binary_digits",
+            "type": "number",
+            "default_value": 101101,
+            "min": 0,
+            "max": 1000000000000000,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            }
+          },
+          {
+            "key": "source_base",
+            "type": "select",
+            "default_value": "2",
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": "2",
+                "label_zh": "二进制 (base-2)",
+                "label_en": "Binary (base-2)"
+              },
+              {
+                "value": "8",
+                "label_zh": "八进制 (base-8)",
+                "label_en": "Octal (base-8)"
+              },
+              {
+                "value": "10",
+                "label_zh": "十进制 (base-10)",
+                "label_en": "Decimal (base-10)"
+              },
+              {
+                "value": "16",
+                "label_zh": "十六进制 (base-16)",
+                "label_en": "Hexadecimal (base-16)"
+              }
+            ]
+          },
+          {
+            "key": "bit_width",
+            "type": "number",
+            "default_value": 8,
+            "min": 1,
+            "max": 64,
+            "step": 1,
+            "default_unit": "bit",
+            "allowed_units": [
+              "bit"
+            ],
+            "unit_factors_to_si": {
+              "bit": 1
+            }
+          },
+          {
+            "key": "signed_mode",
+            "type": "select",
+            "default_value": "unsigned",
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": "unsigned",
+                "label_zh": "无符号整数",
+                "label_en": "Unsigned Integer"
+              },
+              {
+                "value": "twos_complement",
+                "label_zh": "二进制补码",
+                "label_en": "Two's Complement"
+              }
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "key": "decimal_value",
+            "unit": "empty",
+            "precision": 0,
+            "is_primary": true
+          },
+          {
+            "key": "bit_count",
+            "unit": "bit",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "weighted_sum",
+            "unit": "empty",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "max_unsigned",
+            "unit": "empty",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "utilization_ratio",
+            "unit": "%",
+            "precision": 2,
+            "is_primary": false
+          },
+          {
+            "key": "signed_decimal",
+            "unit": "empty",
+            "precision": 0,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": true
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "日常标准换算",
+          "name_zh_tw": "日常標準換算",
+          "name_en": "Everyday Standard Conversion",
+          "name_ja": "日常の標準換算",
+          "name_fr": "Conversion quotidienne standard",
+          "name_es": "Conversión cotidiana estándar",
+          "inputs": {
+            "binary_digits": 101101,
+            "source_base": "2",
+            "bit_width": 8,
+            "signed_mode": "unsigned"
+          },
+          "units": {
+            "binary_digits": "empty",
+            "source_base": "empty",
+            "bit_width": "bit",
+            "signed_mode": "empty"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "大数值/临界换算",
+          "name_zh_tw": "大數值/臨界換算",
+          "name_en": "Large-Value / Boundary Conversion",
+          "name_ja": "大きな値・境界換算",
+          "name_fr": "Grande valeur / limite",
+          "name_es": "Valor grande / límite",
+          "inputs": {
+            "binary_digits": 11001100,
+            "source_base": "2",
+            "bit_width": 8,
+            "signed_mode": "unsigned"
+          },
+          "units": {
+            "binary_digits": "empty",
+            "source_base": "empty",
+            "bit_width": "bit",
+            "signed_mode": "empty"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "极端边界换算",
+          "name_zh_tw": "極端邊界換算",
+          "name_en": "Extreme Boundary Conversion",
+          "name_ja": "極端な境界値換算",
+          "name_fr": "Conversion aux limites extrêmes",
+          "name_es": "Conversión de límite extremo",
+          "inputs": {
+            "binary_digits": 100000000,
+            "source_base": "2",
+            "bit_width": 8,
+            "signed_mode": "unsigned"
+          },
+          "units": {
+            "binary_digits": "empty",
+            "source_base": "empty",
+            "bit_width": "bit",
+            "signed_mode": "empty"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "英制/混合单位换算",
+          "name_zh_tw": "英制/混合單位換算",
+          "name_en": "Imperial / Mixed Units",
+          "name_ja": "ヤードポンド・混合単位",
+          "name_fr": "Unités impériales / mixtes",
+          "name_es": "Unidades imperiales / mixtas",
+          "inputs": {
+            "binary_digits": 101101,
+            "source_base": "16",
+            "bit_width": 32,
+            "signed_mode": "unsigned"
+          },
+          "units": {
+            "binary_digits": "empty",
+            "source_base": "empty",
+            "bit_width": "bit",
+            "signed_mode": "empty"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "高精度复核换算",
+          "name_zh_tw": "高精度覆核換算",
+          "name_en": "High-Precision Check",
+          "name_ja": "高精度チェック換算",
+          "name_fr": "Vérification haute précision",
+          "name_es": "Verificación de alta precisión",
+          "inputs": {
+            "binary_digits": 1111111,
+            "source_base": "2",
+            "bit_width": 8,
+            "signed_mode": "twos_complement"
+          },
+          "units": {
+            "binary_digits": "empty",
+            "source_base": "empty",
+            "bit_width": "bit",
+            "signed_mode": "empty"
+          },
+          "expected_status": "safe"
+        }
+      ]
+    },
+    {
+      "id": "CV-1550",
+      "slug": "cv-05-036--cv-1550",
+      "url": "https://www.supercalculator.top/calc/cv-05-036--cv-1550",
+      "standard_ref": "AUTH-CV-SI",
+      "title_en": "UTF-8 Byte & Checksum Calculator",
+      "title_zh": "UTF-8 字节 · 校验和计算器",
+      "source_file": "src/cv-05-036--cv-1550.js",
+      "schema_definition": {
+        "inputs": [
+          {
+            "key": "codepoint",
+            "type": "number",
+            "default_value": 20013,
+            "min": 0,
+            "max": 1114111,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            }
+          },
+          {
+            "key": "char_count",
+            "type": "number",
+            "default_value": 1,
+            "min": 1,
+            "max": 100000,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            }
+          },
+          {
+            "key": "encoding",
+            "type": "select",
+            "default_value": "utf8",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": "utf8",
+                "label_zh": "UTF-8",
+                "label_en": "UTF-8"
+              },
+              {
+                "value": "utf16le",
+                "label_zh": "UTF-16 小端",
+                "label_en": "UTF-16 LE"
+              },
+              {
+                "value": "utf16be",
+                "label_zh": "UTF-16 大端",
+                "label_en": "UTF-16 BE"
+              },
+              {
+                "value": "ascii",
+                "label_zh": "ASCII",
+                "label_en": "ASCII"
+              },
+              {
+                "value": "base64",
+                "label_zh": "Base64",
+                "label_en": "Base64"
+              }
+            ]
+          },
+          {
+            "key": "checksum_algo",
+            "type": "select",
+            "default_value": "crc32",
+            "min": 0,
+            "max": 0,
+            "step": 1,
+            "default_unit": "empty",
+            "allowed_units": [
+              "empty"
+            ],
+            "unit_factors_to_si": {
+              "empty": 1
+            },
+            "options": [
+              {
+                "value": "crc32",
+                "label_zh": "CRC-32",
+                "label_en": "CRC-32"
+              },
+              {
+                "value": "adler32",
+                "label_zh": "Adler-32",
+                "label_en": "Adler-32"
+              },
+              {
+                "value": "xor8",
+                "label_zh": "XOR-8",
+                "label_en": "XOR-8"
+              },
+              {
+                "value": "sum8",
+                "label_zh": "SUM-8",
+                "label_en": "SUM-8"
+              }
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "key": "utf8_bytes_per_char",
+            "unit": "byte",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "total_utf8_bytes",
+            "unit": "byte",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "checksum_value",
+            "unit": "checksum",
+            "precision": 0,
+            "is_primary": false
+          },
+          {
+            "key": "byte_checksum_product",
+            "unit": "byte·checksum",
+            "precision": 0,
+            "is_primary": true
+          },
+          {
+            "key": "checksum_density",
+            "unit": "checksum/byte",
+            "precision": 6,
+            "is_primary": false
+          },
+          {
+            "key": "encoded_length",
+            "unit": "byte",
+            "precision": 0,
+            "is_primary": false
+          }
+        ],
+        "supports_goal_seek": true
+      },
+      "sample_cases": [
+        {
+          "case_id": "case-01-standard",
+          "name_zh": "日常标准换算",
+          "name_zh_tw": "日常標準換算",
+          "name_en": "Everyday Standard Conversion",
+          "name_ja": "日常の標準換算",
+          "name_fr": "Conversion quotidienne standard",
+          "name_es": "Conversión cotidiana estándar",
+          "inputs": {
+            "codepoint": 20013,
+            "char_count": 1,
+            "encoding": "utf8",
+            "checksum_algo": "crc32"
+          },
+          "units": {
+            "codepoint": "empty",
+            "char_count": "empty",
+            "encoding": "empty",
+            "checksum_algo": "empty"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-02-high-load",
+          "name_zh": "大数值/临界换算",
+          "name_zh_tw": "大數值/臨界換算",
+          "name_en": "Large-Value / Boundary Conversion",
+          "name_ja": "大きな値・境界換算",
+          "name_fr": "Grande valeur / limite",
+          "name_es": "Valor grande / límite",
+          "inputs": {
+            "codepoint": 20013,
+            "char_count": 2000,
+            "encoding": "utf8",
+            "checksum_algo": "crc32"
+          },
+          "units": {
+            "codepoint": "empty",
+            "char_count": "empty",
+            "encoding": "empty",
+            "checksum_algo": "empty"
+          },
+          "expected_status": "warning"
+        },
+        {
+          "case_id": "case-03-critical-alert",
+          "name_zh": "极端边界换算",
+          "name_zh_tw": "極端邊界換算",
+          "name_en": "Extreme Boundary Conversion",
+          "name_ja": "極端な境界値換算",
+          "name_fr": "Conversion aux limites extrêmes",
+          "name_es": "Conversión de límite extremo",
+          "inputs": {
+            "codepoint": 20013,
+            "char_count": 30000,
+            "encoding": "utf8",
+            "checksum_algo": "crc32"
+          },
+          "units": {
+            "codepoint": "empty",
+            "char_count": "empty",
+            "encoding": "empty",
+            "checksum_algo": "empty"
+          },
+          "expected_status": "critical"
+        },
+        {
+          "case_id": "case-04-imperial-units",
+          "name_zh": "英制/混合单位换算",
+          "name_zh_tw": "英制/混合單位換算",
+          "name_en": "Imperial / Mixed Units",
+          "name_ja": "ヤードポンド・混合単位",
+          "name_fr": "Unités impériales / mixtes",
+          "name_es": "Unidades imperiales / mixtas",
+          "inputs": {
+            "codepoint": 65,
+            "char_count": 100,
+            "encoding": "base64",
+            "checksum_algo": "adler32"
+          },
+          "units": {
+            "codepoint": "empty",
+            "char_count": "empty",
+            "encoding": "empty",
+            "checksum_algo": "empty"
+          },
+          "expected_status": "safe"
+        },
+        {
+          "case_id": "case-05-precision-check",
+          "name_zh": "高精度复核换算",
+          "name_zh_tw": "高精度覆核換算",
+          "name_en": "High-Precision Check",
+          "name_ja": "高精度チェック換算",
+          "name_fr": "Vérification haute précision",
+          "name_es": "Verificación de alta precisión",
+          "inputs": {
+            "codepoint": 20013,
+            "char_count": 1365,
+            "encoding": "utf8",
+            "checksum_algo": "xor8"
+          },
+          "units": {
+            "codepoint": "empty",
+            "char_count": "empty",
+            "encoding": "empty",
+            "checksum_algo": "empty"
+          },
+          "expected_status": "safe"
+        }
+      ]
+    }
+  ]
+}

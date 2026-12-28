@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0 vs 671,036,344,478,203,900: One Positional-Expansion Algorithm, Four Standard Scenarios, 17 Orders of Magnitude — Offline Preview</title>
+<style>
+:root{--blue:#2563EB;--slate:#0F172A;--muted:#64748B;--line:#E2E8F0;--bg:#F8FAFC;--ok:#059669;--warn:#D97706;--crit:#DC2626}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--slate);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}
+h1{font-size:26px;line-height:1.3;margin:8px 0 6px}h2{font-size:18px;margin:26px 0 12px}.sub{color:var(--muted);font-size:14px}
+.chip{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:99px;background:#EFF6FF;color:var(--blue);margin-right:6px}
+.chip.dark{background:#E2E8F0;color:var(--slate)}.grid{display:grid;grid-template-columns:minmax(280px,360px) 1fr;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.03em}
+input,select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px;background:#fff;color:var(--slate)}
+input:focus,select:focus{outline:2px solid #BFDBFE;border-color:var(--blue)}.row{display:flex;gap:8px}.row>*{flex:1}
+button{cursor:pointer;font:inherit;font-weight:600;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--slate);padding:9px 14px}
+button:hover{border-color:var(--blue);color:var(--blue)}button.primary{background:var(--blue);color:#fff;border-color:var(--blue)}button.primary:hover{background:#1D4ED8;color:#fff}
+.btnbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.result{font-size:30px;font-weight:700;letter-spacing:-.02em;margin:2px 0 2px}.unit{color:var(--muted);font-size:13px}
+.status{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:3px 10px;border-radius:99px}
+.status.safe{background:#ECFDF5;color:var(--ok)}.status.warning{background:#FFFBEB;color:var(--warn)}.status.critical{background:#FEF2F2;color:var(--crit)}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);background:#F8FAFC}td.mono,code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px}
+.bars{display:flex;align-items:flex-end;gap:12px;height:170px;padding:10px 0;border-bottom:1px solid var(--line)}.bar{flex:1;background:linear-gradient(180deg,#60A5FA,#2563EB);border-radius:6px 6px 0 0;min-height:4px;position:relative}
+.bar.hl{background:linear-gradient(180deg,#FCD34D,#D97706)}.bar span{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted)}
+.xlab{display:flex;gap:12px;margin-top:8px;font-size:11px;color:var(--muted);text-align:center}.xlab>*{flex:1;word-break:break-word}
+footer{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.small{font-size:12px;color:var(--muted)}a{color:var(--blue)}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header>
+<span class="chip">Conversion &amp; Numeration</span><span class="chip dark">CV-05</span><span class="chip dark">trend</span>
+<h1>0 vs 671,036,344,478,203,900: One Positional-Expansion Algorithm, Four Standard Scenarios, 17 Orders of Magnitude</h1>
+<div class="sub">The China GB scenario returns 0 because the binary string contains illegal digits; the US octal case returns 1.76×10^13, the EU decimal case 7×10^14, and the international hex case 6.71×10^17.</div>
+<div class="sub" style="margin-top:6px">Offline interactive preview · single file, zero CDN · 2 real calculators inlined</div>
+</header>
+<h2>Chart data · bar (decimal_value (unitless))</h2><div class="card"><div class="bars">
+<div class="bar" style="height:4px"><span>0</span></div>
+<div class="bar" style="height:4px"><span>17592186044416</span></div>
+<div class="bar" style="height:4px"><span>700000000000000</span></div>
+<div class="bar hl" style="height:140px"><span>671036344478203900</span></div>
+</div><div class="xlab">
+<div>China GB scenario</div>
+<div>US ASME/ASTM scenario</div>
+<div>EU EN/ISO scenario</div>
+<div>International</div>
+</div></div>
+<h2>Interactive calculator</h2>
+<div class="grid">
+<div class="card"><label>Calculator</label><select id="calcSel"></select><div id="fields"></div>
+<label>Preset (sample_cases)</label><select id="caseSel"></select>
+<div class="btnbar"><button class="primary" id="runBtn">Run calculation</button><button id="resetBtn">Reset defaults</button></div>
+<p class="small" style="margin-top:14px">Switch parameters above — results recompute instantly. All logic is the exact <code>implementation.js_code</code> from SuperCalculator, inlined into this file.</p></div>
+<div class="card"><div class="sub">PRIMARY OUTPUT</div><div class="result" id="mainOut">—</div><div class="unit" id="mainUnit"></div>
+<div style="margin-top:10px"><span class="status safe" id="statusBadge">safe</span> <span class="small" id="calcId"></span></div>
+<h2 style="margin-top:22px">All outputs</h2><table><thead><tr><th>Output</th><th>Value</th><th>Unit</th></tr></thead><tbody id="outBody"></tbody></table>
+<h2 style="margin-top:22px">Audit steps</h2><table><thead><tr><th>#</th><th>Formula</th><th>Substituted</th><th>Value</th><th>Unit</th></tr></thead><tbody id="stepBody"></tbody></table></div>
+</div>
+<footer><div>MIT © TRANSCEND DATA LLC · <a href="https://www.supercalculator.top/insights/numeral-systems-encoding-standard-cross-case-11" target="_blank" rel="noopener">https://www.supercalculator.top/insights/numeral-systems-encoding-standard-cross-case-11</a></div>
+<a id="pdfBtn" href="https://www.supercalculator.top/calc/cv-05-011--cv-1525" target="_blank" rel="noopener"><button class="primary">前往 SuperCalculator 导出带审计链 PDF 报告 →</button></a></footer>
+</div><script>
+const SCHEMAS = {"cv-05-011--cv-1525":{"id":"CV-1525","title":"Binary to Decimal Converter — Positional Weight Expansion","url":"https://www.supercalculator.top/calc/cv-05-011--cv-1525","inputs":[{"key":"binary_digits","type":"number","def":101101,"unit":"empty","units":["empty"],"min":0,"max":1000000000000000,"step":1,"options":null},{"key":"source_base","type":"select","def":"2","unit":"empty","units":["empty"],"options":["2","8","10","16"]},{"key":"bit_width","type":"number","def":8,"unit":"bit","units":["bit"],"min":1,"max":64,"step":1,"options":null},{"key":"signed_mode","type":"select","def":"unsigned","unit":"empty","units":["empty"],"options":["unsigned","twos_complement"]}],"outputs":[{"key":"decimal_value","unit":"empty","primary":true},{"key":"bit_count","unit":"bit","primary":false},{"key":"weighted_sum","unit":"empty","primary":false},{"key":"max_unsigned","unit":"empty","primary":false},{"key":"utilization_ratio","unit":"%","primary":false},{"key":"signed_decimal","unit":"empty","primary":false}],"cases":[{"case_id":"case-01-standard","name":"Everyday Standard Conversion","inputs":{"binary_digits":101101,"source_base":"2","bit_width":8,"signed_mode":"unsigned"},"units":{"binary_digits":"empty","source_base":"empty","bit_width":"bit","signed_mode":"empty"}},{"case_id":"case-02-high-load","name":"Large-Value / Boundary Conversion","inputs":{"binary_digits":11001100,"source_base":"2","bit_width":8,"signed_mode":"unsigned"},"units":{"binary_digits":"empty","source_base":"empty","bit_width":"bit","signed_mode":"empty"}},{"case_id":"case-03-critical-alert","name":"Extreme Boundary Conversion","inputs":{"binary_digits":100000000,"source_base":"2","bit_width":8,"signed_mode":"unsigned"},"units":{"binary_digits":"empty","source_base":"empty","bit_width":"bit","signed_mode":"empty"}},{"case_id":"case-04-imperial-units","name":"Imperial / Mixed Units","inputs":{"binary_digits":101101,"source_base":"16","bit_width":32,"signed_mode":"unsigned"},"units":{"binary_digits":"empty","source_base":"empty","bit_width":"bit","signed_mode":"empty"}},{"case_id":"case-05-precision-check","name":"High-Precision Check","inputs":{"binary_digits":1111111,"source_base":"2","bit_width":8,"signed_mode":"twos_complement"},"units":{"binary_digits":"empty","source_base":"empty","bit_width":"bit","signed_mode":"empty"}}]},"cv-05-036--cv-1550":{"id":"CV-1550","title":"UTF-8 Byte & Checksum Calculator","url":"https://www.supercalculator.top/calc/cv-05-036--cv-1550","inputs":[{"key":"codepoint","type":"number","def":20013,"unit":"empty","units":["empty"],"min":0,"max":1114111,"step":1,"options":null},{"key":"char_count","type":"number","def":1,"unit":"empty","units":["empty"],"min":1,"max":100000,"step":1,"options":null},{"key":"encoding","type":"select","def":"utf8","unit":"empty","units":["empty"],"min":0,"max":0,"step":1,"options":["utf8","utf16le","utf16be","ascii","base64"]},{"key":"checksum_algo","type":"select","def":"crc32","unit":"empty","units":["empty"],"min":0,"max":0,"step":1,"options":["crc32","adler32","xor8","sum8"]}],"outputs":[{"key":"utf8_bytes_per_char","unit":"byte","primary":false},{"key":"total_utf8_bytes","unit":"byte","primary":false},{"key":"checksum_value","unit":"checksum","primary":false},{"key":"byte_checksum_product","unit":"byte·checksum","primary":true},{"key":"checksum_density","unit":"checksum/byte","primary":false},{"key":"encoded_length","unit":"byte","primary":false}],"cases":[{"case_id":"case-01-standard","name":"Everyday Standard Conversion","inputs":{"codepoint":20013,"char_count":1,"encoding":"utf8","checksum_algo":"crc32"},"units":{"codepoint":"empty","char_count":"empty","encoding":"empty","checksum_algo":"empty"}},{"case_id":"case-02-high-load","name":"Large-Value / Boundary Conversion","inputs":{"codepoint":20013,"char_count":2000,"encoding":"utf8","checksum_algo":"crc32"},"units":{"codepoint":"empty","char_count":"empty","encoding":"empty","checksum_algo":"empty"}},{"case_id":"case-03-critical-alert","name":"Extreme Boundary Conversion","inputs":{"codepoint":20013,"char_count":30000,"encoding":"utf8","checksum_algo":"crc32"},"units":{"codepoint":"empty","char_count":"empty","encoding":"empty","checksum_algo":"empty"}},{"case_id":"case-04-imperial-units","name":"Imperial / Mixed Units","inputs":{"codepoint":65,"char_count":100,"encoding":"base64","checksum_algo":"adler32"},"units":{"codepoint":"empty","char_count":"empty","encoding":"empty","checksum_algo":"empty"}},{"case_id":"case-05-precision-check","name":"High-Precision Check","inputs":{"codepoint":20013,"char_count":1365,"encoding":"utf8","checksum_algo":"xor8"},"units":{"codepoint":"empty","char_count":"empty","encoding":"empty","checksum_algo":"empty"}}]}};
+const CALCS = {};
+CALCS["cv-05-011--cv-1525"] = (function () {
+function calculate(inputs, units) {
+  const steps = [];
+  const inp = inputs || {};
+  const u = units || {};
+  const BASE_MAP = { '2': 2, '8': 8, '10': 10, '16': 16 };
+
+  const rawDigits = (inp.binary_digits !== undefined && inp.binary_digits !== null) ? inp.binary_digits : 101101;
+  const sourceBaseKey = String((inp.source_base !== undefined && inp.source_base !== null) ? inp.source_base : '2');
+  const bitWidthRaw = Number((inp.bit_width !== undefined && inp.bit_width !== null) ? inp.bit_width : 8);
+  const signedMode = String((inp.signed_mode !== undefined && inp.signed_mode !== null) ? inp.signed_mode : 'unsigned');
+
+  const base = BASE_MAP[sourceBaseKey] || 2;
+  let bw = Math.floor(bitWidthRaw);
+  if (!isFinite(bw)) { bw = 8; }
+  const bitWidth = Math.max(1, Math.min(64, bw));
+
+  let digitStr = String(rawDigits).trim();
+  let negative = false;
+  if (digitStr.charAt(0) === '-') { negative = true; digitStr = digitStr.slice(1); }
+  digitStr = digitStr.replace(/^0+(?=.)/, '');
+  if (digitStr === '') { digitStr = '0'; }
+
+  steps.push({
+    step_no: 1,
+    key: 'normalize',
+    formula: 'D = strip_leading_zeros(raw)',
+    substituted: 'raw=' + rawDigits + ', base=' + base + ', width=' + bitWidth,
+    value: digitStr.length,
+    unit: 'digit'
+  });
+
+  let decimal = 0;
+  const n = digitStr.length;
+  for (let i = 0; i < n; i++) {
+    const ch = digitStr.charAt(i).toUpperCase();
+    const d = parseInt(ch, 16);
+    if (isNaN(d) || d >= base) {
+      return {
+        outputs: { decimal_value: 0, bit_count: 0, weighted_sum: 0, max_unsigned: 0, utilization_ratio: 0, signed_decimal: 0 },
+        steps: steps.concat([{ step_no: 2, key: 'invalid_digit', formula: 'd_i < base', substituted: 'char=' + ch + ', base=' + base, value: 0, unit: 'empty' }]),
+        status: 'critical',
+        triggered_threshold_index: 2
+      };
+    }
+    const power = n - 1 - i;
+    const term = d * Math.pow(base, power);
+    decimal += term;
+    steps.push({
+      step_no: 2 + i,
+      key: 'digit_' + i,
+      formula: 'd_i * base^p',
+      substituted: d + ' * ' + base + '^' + power + ' = ' + term,
+      value: term,
+      unit: 'empty'
+    });
+  }
+
+  if (negative) { decimal = -decimal; }
+
+  const bitCount = decimal === 0 ? 1 : Math.floor(Math.log2(Math.abs(decimal))) + 1;
+  const maxUnsigned = Math.pow(2, bitWidth) - 1;
+  const utilization = maxUnsigned > 0 ? (Math.abs(decimal) / maxUnsigned) * 100 : 0;
+
+  let signedDecimal = decimal;
+  if (signedMode === 'twos_complement' && decimal >= 0) {
+    const half = Math.pow(2, bitWidth - 1);
+    if (decimal >= half) { signedDecimal = decimal - Math.pow(2, bitWidth); }
+  }
+
+  let status = 'safe';
+  let idx = 0;
+  if (bitCount > bitWidth || Math.abs(decimal) >= maxUnsigned) { status = 'critical'; idx = 2; }
+  else if (utilization >= 80) { status = 'warning'; idx = 1; }
+
+  steps.push({
+    step_no: 2 + n,
+    key: 'aggregate',
+    formula: 'V = sum(d_i * base^p_i)',
+    substituted: 'V = ' + decimal,
+    value: decimal,
+    unit: 'empty'
+  });
+  steps.push({
+    step_no: 3 + n,
+    key: 'threshold',
+    formula: 'U = |V| / (2^w - 1) * 100',
+    substituted: 'U = ' + utilization.toFixed(2) + '%',
+    value: utilization,
+    unit: '%'
+  });
+
+  return {
+    outputs: {
+      decimal_value: decimal,
+      bit_count: bitCount,
+      weighted_sum: decimal,
+      max_unsigned: maxUnsigned,
+      utilization_ratio: utilization,
+      signed_decimal: signedDecimal
+    },
+    steps: steps,
+    status: status,
+    triggered_threshold_index: idx
+  };
+}
+return { calculate };
+})();
+
+CALCS["cv-05-036--cv-1550"] = (function () {
+function calculate(inputs, units) {
+  const steps = [];
+  const inp = inputs || {};
+  const u = units || {};
+
+  let cp = inp.codepoint !== undefined && inp.codepoint !== null ? Number(inp.codepoint) : 20013;
+  if (!isFinite(cp)) cp = 20013;
+  cp = Math.floor(cp);
+  cp = Math.max(0, Math.min(1114111, cp));
+  if (cp >= 0xD800 && cp <= 0xDFFF) cp = 0xFFFD;
+
+  let n = inp.char_count !== undefined && inp.char_count !== null ? Number(inp.char_count) : 1;
+  if (!isFinite(n)) n = 1;
+  n = Math.floor(n);
+  n = Math.max(1, Math.min(100000, n));
+
+  const encoding = String(inp.encoding !== undefined && inp.encoding !== null ? inp.encoding : 'utf8');
+  const algo = String(inp.checksum_algo !== undefined && inp.checksum_algo !== null ? inp.checksum_algo : 'crc32');
+
+  steps.push({ step_no: 1, key: 'codepoint', formula: 'cp = clamp(floor(codepoint), 0, 0x10FFFF)', substituted: 'cp = ' + cp, value: cp, unit: 'code point' });
+  steps.push({ step_no: 2, key: 'char_count', formula: 'n = clamp(floor(char_count), 1, 100000)', substituted: 'n = ' + n, value: n, unit: 'char' });
+
+  function utf8Bytes(c) {
+    if (c < 0x80) return [c];
+    if (c < 0x800) return [0xC0 | (c >> 6), 0x80 | (c & 0x3F)];
+    if (c < 0x10000) return [0xE0 | (c >> 12), 0x80 | ((c >> 6) & 0x3F), 0x80 | (c & 0x3F)];
+    return [0xF0 | (c >> 18), 0x80 | ((c >> 12) & 0x3F), 0x80 | ((c >> 6) & 0x3F), 0x80 | (c & 0x3F)];
+  }
+
+  const unitBytes = utf8Bytes(cp);
+  const bytesPerChar = unitBytes.length;
+  const totalBytes = bytesPerChar * n;
+
+  steps.push({ step_no: 3, key: 'utf8_bytes_per_char', formula: 'L = 1 (cp<0x80) | 2 (cp<0x800) | 3 (cp<0x10000) | 4 (cp<=0x10FFFF)', substituted: 'L = ' + bytesPerChar, value: bytesPerChar, unit: 'byte' });
+  steps.push({ step_no: 4, key: 'total_utf8_bytes', formula: 'B = L × n', substituted: 'B = ' + bytesPerChar + ' × ' + n + ' = ' + totalBytes, value: totalBytes, unit: 'byte' });
+
+  const buf = new Uint8Array(totalBytes);
+  for (let i = 0; i < n; i++) buf.set(unitBytes, i * bytesPerChar);
+
+  let checksum = 0;
+  if (algo === 'crc32') {
+    const t = new Uint32Array(256);
+    for (let i = 0; i < 256; i++) {
+      let c = i;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+      t[i] = c >>> 0;
+    }
+    let c = 0xFFFFFFFF;
+    for (let i = 0; i < buf.length; i++) c = t[(c ^ buf[i]) & 0xFF] ^ (c >>> 8);
+    checksum = (c ^ 0xFFFFFFFF) >>> 0;
+  } else if (algo === 'adler32') {
+    let a = 1, b = 0;
+    for (let i = 0; i < buf.length; i++) { a = (a + buf[i]) % 65521; b = (b + a) % 65521; }
+    checksum = ((b << 16) | a) >>> 0;
+  } else if (algo === 'xor8') {
+    let x = 0;
+    for (let i = 0; i < buf.length; i++) x ^= buf[i];
+    checksum = x;
+  } else {
+    let s = 0;
+    for (let i = 0; i < buf.length; i++) s = (s + buf[i]) & 0xFF;
+    checksum = s;
+  }
+
+  steps.push({ step_no: 5, key: 'checksum_value', formula: 'C = checksum(bytes, algo)', substituted: 'C = ' + checksum + ' (' + algo + ')', value: checksum, unit: 'checksum' });
+
+  const product = totalBytes * checksum;
+  const density = totalBytes > 0 ? checksum / totalBytes : 0;
+
+  steps.push({ step_no: 6, key: 'byte_checksum_product', formula: 'P = B × C', substituted: 'P = ' + totalBytes + ' × ' + checksum + ' = ' + product, value: product, unit: 'byte·checksum' });
+  steps.push({ step_no: 7, key: 'checksum_density', formula: 'D = C / B', substituted: 'D = ' + checksum + ' / ' + totalBytes + ' = ' + density.toFixed(6), value: density, unit: 'checksum/byte' });
+
+  let encodedLength = totalBytes;
+  if (encoding === 'utf16le' || encoding === 'utf16be') {
+    encodedLength = (cp < 0x10000 ? 2 : 4) * n;
+  } else if (encoding === 'ascii') {
+    encodedLength = cp < 0x80 ? n : 0;
+  } else if (encoding === 'base64') {
+    encodedLength = Math.ceil(totalBytes / 3) * 4;
+  }
+
+  steps.push({ step_no: 8, key: 'encoded_length', formula: 'E = f(encoding, B, n)', substituted: 'E = ' + encodedLength + ' (' + encoding + ')', value: encodedLength, unit: 'byte' });
+
+  let status = 'safe';
+  let idx = 0;
+  if (totalBytes > 65536) { status = 'critical'; idx = 2; }
+  else if (totalBytes > 4096) { status = 'warning'; idx = 1; }
+
+  steps.push({ step_no: 9, key: 'status', formula: 'B ≤ 4096 → safe; 4096 < B ≤ 65536 → warning; B > 65536 → critical', substituted: 'B = ' + totalBytes + ' → ' + status, value: idx, unit: 'level' });
+
+  return {
+    outputs: {
+      utf8_bytes_per_char: bytesPerChar,
+      total_utf8_bytes: totalBytes,
+      checksum_value: checksum,
+      byte_checksum_product: product,
+      checksum_density: density,
+      encoded_length: encodedLength
+    },
+    steps: steps,
+    status: status,
+    triggered_threshold_index: idx
+  };
+}
+return { calculate };
+})();
+
+const $ = id => document.getElementById(id);
+const sel = $('calcSel'), fields = $('fields'), caseSel = $('caseSel');
+function num(v){ if(typeof v === 'number') return Number.isFinite(v) ? (Math.round(v*1e6)/1e6).toString() : String(v); return v === null || v === undefined ? '-' : String(v); }
+Object.keys(SCHEMAS).forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = SCHEMAS[s].id + ' · ' + SCHEMAS[s].title; sel.appendChild(o); });
+function buildFields(slug){
+  const sc = SCHEMAS[slug]; fields.innerHTML = '';
+  sc.inputs.forEach(i => {
+    const lab = document.createElement('label'); lab.textContent = i.key + (i.unit ? ' (' + i.unit + ')' : ''); fields.appendChild(lab);
+    const row = document.createElement('div'); row.className = 'row';
+    let inp;
+    if (i.options && i.options.length){ inp = document.createElement('select'); i.options.forEach(v => { const o=document.createElement('option'); o.value=v; o.textContent=String(v); inp.appendChild(o); }); }
+    else { inp = document.createElement('input'); inp.type='number'; if(i.min!==undefined) inp.min=i.min; if(i.max!==undefined) inp.max=i.max; inp.step = i.step || 'any'; }
+    inp.id = 'f_' + i.key; inp.dataset.key = i.key; inp.value = i.def === undefined || i.def === null ? '' : i.def;
+    inp.addEventListener('input', run); inp.addEventListener('change', run);
+    row.appendChild(inp);
+    if (i.units && i.units.length > 1){ const u = document.createElement('select'); u.id='u_'+i.key; u.dataset.unit=i.key; i.units.forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;u.appendChild(o);}); u.value=i.unit; u.addEventListener('change',run); row.appendChild(u); }
+    fields.appendChild(row);
+  });
+  caseSel.innerHTML = '';
+  const none = document.createElement('option'); none.value=''; none.textContent='— manual —'; caseSel.appendChild(none);
+  sc.cases.forEach((c,idx)=>{ const o=document.createElement('option'); o.value=String(idx); o.textContent=c.case_id+' · '+c.name; caseSel.appendChild(o); });
+}
+function collect(slug){
+  const sc = SCHEMAS[slug], inputs={}, units={};
+  sc.inputs.forEach(i=>{
+    const el = document.getElementById('f_'+i.key); let v = el ? el.value : i.def;
+    if (!(i.options && i.options.length) && v !== '') v = Number(v);
+    inputs[i.key] = v;
+    const u = document.getElementById('u_'+i.key); if(u) units[i.key]=u.value; else if(i.unit) units[i.key]=i.unit;
+  });
+  return {inputs, units};
+}
+function run(){
+  const slug = sel.value, sc = SCHEMAS[slug], fn = CALCS[slug];
+  if(!fn || !fn.calculate) return;
+  const {inputs, units} = collect(slug);
+  let r;
+  try { r = fn.calculate(inputs, units); } catch(e){ $('mainOut').textContent='error'; $('mainUnit').textContent=String(e.message||e); return; }
+  const outs = (r && r.outputs) || {};
+  const primary = sc.outputs.find(o=>o.primary) || sc.outputs[0];
+  const pk = primary ? primary.key : Object.keys(outs)[0];
+  $('mainOut').textContent = num(outs[pk]);
+  $('mainUnit').textContent = (primary && primary.unit) || '';
+  const badge = $('statusBadge'); badge.textContent = r.status || '-'; badge.className = 'status ' + (['safe','warning','critical'].includes(r.status) ? r.status : 'safe');
+  $('calcId').textContent = sc.id + ' · triggered_threshold_index=' + (r.triggered_threshold_index === undefined ? '-' : r.triggered_threshold_index);
+  const ob = $('outBody'); ob.innerHTML='';
+  Object.keys(outs).forEach(k=>{ const o=sc.outputs.find(x=>x.key===k); const tr=document.createElement('tr'); tr.innerHTML='<td class="mono">'+k+'</td><td class="mono">'+num(outs[k])+'</td><td>'+((o&&o.unit)||'')+'</td>'; ob.appendChild(tr); });
+  const sb = $('stepBody'); sb.innerHTML='';
+  ((r && r.steps) || []).forEach(s=>{ const tr=document.createElement('tr'); tr.innerHTML='<td>'+s.step_no+'</td><td class="mono">'+num(s.formula)+'</td><td class="mono">'+num(s.substituted)+'</td><td class="mono">'+num(s.value)+'</td><td>'+num(s.unit)+'</td>'; sb.appendChild(tr); });
+}
+sel.addEventListener('change', ()=>{ buildFields(sel.value); $('pdfBtn').href = SCHEMAS[sel.value].url; run(); });
+caseSel.addEventListener('change', ()=>{
+  const idx = caseSel.value; if(idx==='') return;
+  const c = SCHEMAS[sel.value].cases[Number(idx)];
+  Object.entries(c.inputs||{}).forEach(([k,v])=>{ const el=document.getElementById('f_'+k); if(el) el.value=v; });
+  Object.entries(c.units||{}).forEach(([k,v])=>{ const el=document.getElementById('u_'+k); if(el) el.value=v; });
+  run();
+});
+$('runBtn').addEventListener('click', run);
+$('resetBtn').addEventListener('click', ()=>{ buildFields(sel.value); run(); });
+buildFields(sel.value); run();
+
+</script></body></html>

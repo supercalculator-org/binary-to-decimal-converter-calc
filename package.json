@@ -1,0 +1,21 @@
+{
+  "name": "0-vs-671-036-344-478-203-900-one-positional-expansion-algorithm-four-standard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "0 vs 671,036,344,478,203,900: One Positional-Expansion Algorithm, Four Standard Scenarios, 17 Orders of Magnitude — reproducible calculators & Insights report",
+  "license": "MIT",
+  "author": "TRANSCEND DATA LLC",
+  "scripts": {
+    "run": "node src/run_all.js",
+    "test": "node src/run_all.js"
+  },
+  "keywords": [
+    "Conversion & Numeration",
+    "CV-05",
+    "trend",
+    "calculator",
+    "insights",
+    "open-data"
+  ]
+}

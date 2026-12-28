@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-01323",
+  "article_key": "numeral-systems-encoding-standard-cross-case-11",
+  "title_en": "0 vs 671,036,344,478,203,900: One Positional-Expansion Algorithm, Four Standard Scenarios, 17 Orders of Magnitude",
+  "source_report": "https://www.supercalculator.top/insights/numeral-systems-encoding-standard-cross-case-11",
+  "chart_type": "bar",
+  "unit": "decimal_value (unitless)",
+  "labels": [
+    "China GB scenario",
+    "US ASME/ASTM scenario",
+    "EU EN/ISO scenario",
+    "International"
+  ],
+  "values": [
+    0,
+    17592186044416,
+    700000000000000,
+    671036344478203900
+  ],
+  "highlight_index": 3
+}

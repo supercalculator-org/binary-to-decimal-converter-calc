@@ -1,0 +1,256 @@
+{
+  "$schema_note": "SuperCalculator stateless MCP config example. Endpoint and API key are placeholders — fill before use.",
+  "mcpServers": {
+    "supercalculator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supercalculator/mcp-server@latest"
+      ],
+      "env": {
+        "SUPERCALC_DOMAIN": "www.supercalculator.top",
+        "SUPERCALC_GATEWAY": "rapidapi",
+        "SUPERCALC_API_KEY": "<GET_FROM_RAPIDAPI_OR_SMITHERY>"
+      }
+    }
+  },
+  "stateless_http_endpoint": "https://REPLACE-WITH-YOUR-MCP-ENDPOINT/mcp",
+  "endpoint_is_placeholder": true,
+  "transport": "stateless-json-rpc",
+  "zero_retention": true,
+  "article": {
+    "id": "TRD-01323",
+    "key": "numeral-systems-encoding-standard-cross-case-11",
+    "kind": "trend",
+    "domain": "CV",
+    "sub_category": "CV-05",
+    "report_url": "https://www.supercalculator.top/insights/numeral-systems-encoding-standard-cross-case-11"
+  },
+  "response_fields": [
+    "result",
+    "scientific_basis",
+    "audit_summary",
+    "audit_trail",
+    "report_url",
+    "citation",
+    "warnings",
+    "quota_remaining"
+  ],
+  "tools": [
+    {
+      "name": "calc_cv_1525_cv_05_011_cv_1525",
+      "name_source": "generated from id + slug",
+      "calculator_id": "CV-1525",
+      "slug": "cv-05-011--cv-1525",
+      "site_url": "https://www.supercalculator.top/calc/cv-05-011--cv-1525",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "binary_digits": {
+            "type": "number",
+            "description": "binary_digits (empty)",
+            "default": 101101
+          },
+          "binary_digits_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "source_base": {
+            "type": "string",
+            "description": "source_base (empty)",
+            "enum": [
+              "2",
+              "8",
+              "10",
+              "16"
+            ],
+            "default": "2"
+          },
+          "source_base_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "bit_width": {
+            "type": "number",
+            "description": "bit_width (bit)",
+            "default": 8
+          },
+          "bit_width_unit": {
+            "type": "string",
+            "enum": [
+              "bit"
+            ],
+            "default": "bit"
+          },
+          "signed_mode": {
+            "type": "string",
+            "description": "signed_mode (empty)",
+            "enum": [
+              "unsigned",
+              "twos_complement"
+            ],
+            "default": "unsigned"
+          },
+          "signed_mode_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          }
+        },
+        "required": [
+          "binary_digits",
+          "source_base",
+          "bit_width",
+          "signed_mode"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "decimal_value": {
+            "type": "number",
+            "description": "decimal_value (empty)"
+          },
+          "bit_count": {
+            "type": "number",
+            "description": "bit_count (bit)"
+          },
+          "weighted_sum": {
+            "type": "number",
+            "description": "weighted_sum (empty)"
+          },
+          "max_unsigned": {
+            "type": "number",
+            "description": "max_unsigned (empty)"
+          },
+          "utilization_ratio": {
+            "type": "number",
+            "description": "utilization_ratio (%)"
+          },
+          "signed_decimal": {
+            "type": "number",
+            "description": "signed_decimal (empty)"
+          }
+        }
+      },
+      "source": "src/cv-05-011--cv-1525.js"
+    },
+    {
+      "name": "calc_cv_1550_cv_05_036_cv_1550",
+      "name_source": "generated from id + slug",
+      "calculator_id": "CV-1550",
+      "slug": "cv-05-036--cv-1550",
+      "site_url": "https://www.supercalculator.top/calc/cv-05-036--cv-1550",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "codepoint": {
+            "type": "number",
+            "description": "codepoint (empty)",
+            "default": 20013
+          },
+          "codepoint_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "char_count": {
+            "type": "number",
+            "description": "char_count (empty)",
+            "default": 1
+          },
+          "char_count_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "encoding": {
+            "type": "string",
+            "description": "encoding (empty)",
+            "enum": [
+              "utf8",
+              "utf16le",
+              "utf16be",
+              "ascii",
+              "base64"
+            ],
+            "default": "utf8"
+          },
+          "encoding_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          },
+          "checksum_algo": {
+            "type": "string",
+            "description": "checksum_algo (empty)",
+            "enum": [
+              "crc32",
+              "adler32",
+              "xor8",
+              "sum8"
+            ],
+            "default": "crc32"
+          },
+          "checksum_algo_unit": {
+            "type": "string",
+            "enum": [
+              "empty"
+            ],
+            "default": "empty"
+          }
+        },
+        "required": [
+          "codepoint",
+          "char_count",
+          "encoding",
+          "checksum_algo"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "utf8_bytes_per_char": {
+            "type": "number",
+            "description": "utf8_bytes_per_char (byte)"
+          },
+          "total_utf8_bytes": {
+            "type": "number",
+            "description": "total_utf8_bytes (byte)"
+          },
+          "checksum_value": {
+            "type": "number",
+            "description": "checksum_value (checksum)"
+          },
+          "byte_checksum_product": {
+            "type": "number",
+            "description": "byte_checksum_product (byte·checksum)"
+          },
+          "checksum_density": {
+            "type": "number",
+            "description": "checksum_density (checksum/byte)"
+          },
+          "encoded_length": {
+            "type": "number",
+            "description": "encoded_length (byte)"
+          }
+        }
+      },
+      "source": "src/cv-05-036--cv-1550.js"
+    }
+  ]
+}
